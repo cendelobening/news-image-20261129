@@ -1,6 +1,6 @@
-[![make.fun](https://make.fun/badge/cendelobening/news-image-20261129)](https://make.fun/bounty/news-image-20261129)
-[![make.fun bounty](https://make.fun/badge/bounty/news-image-20261129)](https://make.fun/bounty/news-image-20261129)
-[![Built with Muse](https://make.fun/badge/built-with-muse)](https://make.fun)
+[![make.fun · news-image-20261129](https://make.fun/badge/news-image-20261129.svg)](https://make.fun/bounty/news-image-20261129?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261129)
+[![rank](https://make.fun/badge/news-image-20261129/cendelobening/news-image-20261129/rank.svg)](https://make.fun/bounty/news-image-20261129/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261129)
+[![reward](https://make.fun/badge/news-image-20261129/cendelobening/news-image-20261129/reward.svg)](https://make.fun/bounty/news-image-20261129?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261129)
 
 # THE WORLD TODAY — Sunday 29 November 2026
 
